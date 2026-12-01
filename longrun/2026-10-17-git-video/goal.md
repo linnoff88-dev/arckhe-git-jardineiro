@@ -11,7 +11,7 @@ publicados no portal e no Telegram ARCKHÉ.DEV.
 ## Critérios de pronto (verificáveis)
 
 **Funçêo**
-- [ ] `ls ~/projetos/output/explica-git-jardineiro/v2/final/*-pt.mp4` → existe; `ffprobe` duraçêo 240–420 s
+- [ ] `ls ~/projetos/output/explica-arckhe-git-jardineiro/v2/final/*-pt.mp4` → existe; `ffprobe` duraçêo 240–420 s
 - [ ] `build_block.py N --strict` em cada bloco → 0 warnings; `hyperframes check` sem `content_overlap`
 - [ ] frame 0 (`ffmpeg -frames:v 1`) mostra a capa do ganho com texto legível (conferido em recorte 3×)
 - [ ] `ls ~/projetos/reel7etapas/edicoes/*git-jardim*/build/video.mp4` → existe; `reel7etapas.py validar` → aprovado

@@ -8,7 +8,7 @@
      "type": "hook",
      "at": "@start",
      "text": "Git explicado como um **jardim**",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/01-capa-hook.png"
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/01-capa-hook.png"
     },
     {
      "type": "keyword",
@@ -20,7 +20,7 @@
     {
      "type": "media",
      "at": "pensar num jardim",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/02-dicionario.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/02-dicionario.png",
      "focus": [
       0.5,
       0.5
@@ -71,7 +71,7 @@
     {
      "type": "media",
      "at": "no fim eu mostro",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/09-ciclo.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/09-ciclo.png",
      "focus": [
       0.5,
       0.5
@@ -123,7 +123,7 @@
     {
      "type": "media",
      "at": "repositório remoto",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/02-dicionario.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/02-dicionario.png",
      "focus": [
       0.62,
       0.22
@@ -143,7 +143,7 @@
     {
      "type": "media",
      "at": "Passo um",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/03-clone.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/03-clone.png",
      "focus": [
       0.5,
       0.5
@@ -158,7 +158,7 @@
     {
      "type": "media",
      "at": "vai até a estufa",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/03-clone.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/03-clone.png",
      "focus": [
       0.2,
       0.35
@@ -208,7 +208,7 @@
     {
      "type": "media",
      "at": "Repare",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/03-clone.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/03-clone.png",
      "focus": [
       0.78,
       0.55
@@ -228,7 +228,7 @@
     {
      "type": "media",
      "at": "Passo dois",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/04-commit.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/04-commit.png",
      "focus": [
       0.5,
       0.5
@@ -243,7 +243,7 @@
     {
      "type": "media",
      "at": "caminho de pedras",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/04-commit.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/04-commit.png",
      "focus": [
       0.25,
       0.7
@@ -370,7 +370,7 @@
     {
      "type": "media",
      "at": "Passo três",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/05-branch.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/05-branch.png",
      "focus": [
       0.5,
       0.5
@@ -385,7 +385,7 @@
     {
      "type": "media",
      "at": "Bateu uma ideia",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/05-branch.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/05-branch.png",
      "focus": [
       0.62,
       0.22
@@ -476,7 +476,7 @@
     {
      "type": "media",
      "at": "Se a ideia",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/05-branch.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/05-branch.png",
      "focus": [
       0.5,
       0.6
@@ -496,7 +496,7 @@
     {
      "type": "media",
      "at": "Passo quatro",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/06-worktree.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/06-worktree.png",
      "focus": [
       0.5,
       0.5
@@ -511,7 +511,7 @@
     {
      "type": "media",
      "at": "a cerca quebrou",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/06-worktree.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/06-worktree.png",
      "focus": [
       0.82,
       0.45
@@ -599,7 +599,7 @@
     {
      "type": "media",
      "at": "Passo cinco",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/07-merge.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/07-merge.png",
      "focus": [
       0.5,
       0.5
@@ -732,7 +732,7 @@
     {
      "type": "media",
      "at": "teste o jardim",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/07-merge.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/07-merge.png",
      "focus": [
       0.5,
       0.7
@@ -752,7 +752,7 @@
     {
      "type": "media",
      "at": "Passo seis",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/08-push.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/08-push.png",
      "focus": [
       0.5,
       0.5
@@ -784,7 +784,7 @@
     {
      "type": "media",
      "at": "Agora a equipe",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/08-push.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/08-push.png",
      "focus": [
       0.72,
       0.45
@@ -840,7 +840,7 @@
     {
      "type": "media",
      "at": "Juntando tudo",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/09-ciclo.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/09-ciclo.png",
      "focus": [
       0.5,
       0.5
@@ -891,7 +891,7 @@
     {
      "type": "media",
      "at": "É o ciclo",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/09-ciclo.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/09-ciclo.png",
      "focus": [
       0.5,
       0.6
@@ -906,7 +906,7 @@
     {
      "type": "media",
      "at": "O guia completo",
-     "src": "/home/nmaldaner/projetos/output/explica-git-jardineiro/media/10-guia.png",
+     "src": "/home/nmaldaner/projetos/output/explica-arckhe-git-jardineiro/media/10-guia.png",
      "focus": [
       0.5,
       0.5

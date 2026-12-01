@@ -1,8 +1,8 @@
 # Git êÂ© um jardim
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -20,8 +20,8 @@ Guia completo (landing + 6 pêÂ¡ginas explicativas): **https://linnoff88-dev
 
 ## ê°Å¸Å½Â¬ VêÂ­deos
 
-- Explicativo 16:9 (3 min): https://github.com/linnoff88-dev/git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-16x9.mp4
-- Reel 9:16 (31 s): https://github.com/linnoff88-dev/git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-reel.mp4
+- Explicativo 16:9 (3 min): https://github.com/linnoff88-dev/arckhe-git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-16x9.mp4
+- Reel 9:16 (31 s): https://github.com/linnoff88-dev/arckhe-git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-reel.mp4
 - Players no guia: https://linnoff88-dev.github.io/
 
 O roteiro e o roteiro visual estêÂ£o em `video/`.
@@ -57,6 +57,6 @@ Projetos e cursos gratuitos: https://ARCKHê AI
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

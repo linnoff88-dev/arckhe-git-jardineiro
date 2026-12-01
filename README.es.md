@@ -14,8 +14,8 @@ Guía completa (landing + 6 páginas explicativas): **https://linnoff88-dev.gith
 
 ## 🎬 Videos
 
-- Explicativo 16:9 (3 min, en portugués): https://github.com/linnoff88-dev/git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-16x9.mp4
-- Reel 9:16 (31 s, en portugués): https://github.com/linnoff88-dev/git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-reel.mp4
+- Explicativo 16:9 (3 min, en portugués): https://github.com/linnoff88-dev/arckhe-git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-16x9.mp4
+- Reel 9:16 (31 s, en portugués): https://github.com/linnoff88-dev/arckhe-git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-reel.mp4
 - Reproductores en la guía: https://linnoff88-dev.github.io/
 
 El guion y el guion visual están en `video/`.

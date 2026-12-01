@@ -14,8 +14,8 @@ Full guide (landing + 6 explainer pages): **https://linnoff88-dev.github.io/
 
 ## 🎬 Videos
 
-- Explainer 16:9 (3 min, Portuguese): https://github.com/linnoff88-dev/git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-16x9.mp4
-- Reel 9:16 (31 s, Portuguese): https://github.com/linnoff88-dev/git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-reel.mp4
+- Explainer 16:9 (3 min, Portuguese): https://github.com/linnoff88-dev/arckhe-git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-16x9.mp4
+- Reel 9:16 (31 s, Portuguese): https://github.com/linnoff88-dev/arckhe-git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-reel.mp4
 - Players in the guide: https://linnoff88-dev.github.io/
 
 Script and visual script are in `video/`.
