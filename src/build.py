@@ -10,7 +10,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SRC = RAIZ / "src"
 SLUG = "git-jardineiro"
 REPO = f"https://github.com/linnoff88-dev/{SLUG}"
-SITE = f"https://linnoff88-dev.github.io/
+SITE = f"https://linnoff88-dev.github.io/arckhe-git-jardineiro/
 LANGS = ["pt", "en", "es"]
 CSS = (SRC / "base.css.html").read_text()
 EXTRA_CSS = """<style>
@@ -39,7 +39,7 @@ EXTRA_CSS = """<style>
   .vids h3{font-size:1rem;margin:0 0 .6em} .vids p{margin:.6em 0 0;font-size:.88rem}
   .bignum{font-family:Sora;font-weight:800;font-size:3.2rem;color:var(--amb);line-height:1}
 </style>"""
-COR = {"main": "#FACC15", "side": "#a78bfa", "remote": "#38bdf8"}
+COR = {"main": "#FACC15", "side": "#a78bfa", "remote": "#697B93"}
 
 
 def esc(s):

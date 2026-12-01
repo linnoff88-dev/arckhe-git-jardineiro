@@ -15,7 +15,7 @@ publicados no portal e no Telegram ARCKHÉ.DEV.
 - [ ] `build_block.py N --strict` em cada bloco → 0 warnings; `hyperframes check` sem `content_overlap`
 - [ ] frame 0 (`ffmpeg -frames:v 1`) mostra a capa do ganho com texto legível (conferido em recorte 3×)
 - [ ] `ls ~/projetos/reel7etapas/edicoes/*git-jardim*/build/video.mp4` → existe; `reel7etapas.py validar` → aprovado
-- [ ] `curl -sI https://linnoff88-dev.github.io/ (e `/guia/en/`, `/guia/es/`) → 200
+- [ ] `curl -sI https://linnoff88-dev.github.io/arckhe-git-jardineiro/ (e `/guia/en/`, `/guia/es/`) → 200
 - [ ] portal: `grep -n git-jardineiro ~/projetos/portal/src/data/*.ts` → card do projeto + vídeo; push no origin
 - [ ] Telegram ARCKHÉ.DEV: id do tópico gravado em `progress.md` + entrada no MENU
 

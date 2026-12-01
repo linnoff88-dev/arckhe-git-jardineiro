@@ -1,6 +1,6 @@
 # Git is a garden
 
-[![Git is a garden](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Git is a garden](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-git-jardineiro/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,24 +10,24 @@ This free guide explains Git through the story of a gardener. Git is a tool that
 
 ## 📖 Guide
 
-Full guide (landing + 6 explainer pages): **https://linnoff88-dev.github.io/
+Full guide (landing + 6 explainer pages): **https://linnoff88-dev.github.io/arckhe-git-jardineiro/
 
 ## 🎬 Videos
 
 - Explainer 16:9 (3 min, Portuguese): https://github.com/linnoff88-dev/arckhe-git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-16x9.mp4
 - Reel 9:16 (31 s, Portuguese): https://github.com/linnoff88-dev/arckhe-git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-reel.mp4
-- Players in the guide: https://linnoff88-dev.github.io/
+- Players in the guide: https://linnoff88-dev.github.io/arckhe-git-jardineiro/
 
 Script and visual script are in `video/`.
 
 ## The 6 steps
 
-1. **Clone** — Bring the garden home: Clone copies the project and its entire history to your computer. (https://linnoff88-dev.github.io/
-2. **Commit** — Take a photo of the garden: Edit, choose what to include, and take the photo. The commit saves it on your computer. (https://linnoff88-dev.github.io/
-3. **Branch** — Try a new idea: A branch is a label that moves along with your new commits. (https://linnoff88-dev.github.io/
-4. **Worktree** — Two flower beds at the same time: A worktree is another folder for the same project, open on another branch. (https://linnoff88-dev.github.io/
-5. **Merge** — Bring the changes together: Merge brings two histories together in a new commit. (https://linnoff88-dev.github.io/
-6. **Push** — Share with the team: Push sends your commits to the remote. Now the team can get them. (https://linnoff88-dev.github.io/
+1. **Clone** — Bring the garden home: Clone copies the project and its entire history to your computer. (https://linnoff88-dev.github.io/arckhe-git-jardineiro/
+2. **Commit** — Take a photo of the garden: Edit, choose what to include, and take the photo. The commit saves it on your computer. (https://linnoff88-dev.github.io/arckhe-git-jardineiro/
+3. **Branch** — Try a new idea: A branch is a label that moves along with your new commits. (https://linnoff88-dev.github.io/arckhe-git-jardineiro/
+4. **Worktree** — Two flower beds at the same time: A worktree is another folder for the same project, open on another branch. (https://linnoff88-dev.github.io/arckhe-git-jardineiro/
+5. **Merge** — Bring the changes together: Merge brings two histories together in a new commit. (https://linnoff88-dev.github.io/arckhe-git-jardineiro/
+6. **Push** — Share with the team: Push sends your commits to the remote. Now the team can get them. (https://linnoff88-dev.github.io/arckhe-git-jardineiro/
 
 | | |
 |---|---|
