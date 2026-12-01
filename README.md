@@ -1,6 +1,6 @@
 # Git é um jardim
 
-[![Git é um jardim](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-git-jardineiro/guia/)
+[![Git é um jardim](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-git-jardineiro/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
