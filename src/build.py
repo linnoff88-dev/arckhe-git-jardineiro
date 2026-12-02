@@ -149,7 +149,7 @@ def pagina(d, lang, sub, corpo, titulo, desc, secoes):
   <span class="clubpro">
     <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ AI" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     {links}
