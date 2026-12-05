@@ -1,6 +1,6 @@
 # Git is a garden
 
-[![Git is a garden](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-git-jardineiro/
+[![Git is a garden](https://linnoff88-dev.github.io/arckhe-git-jardineiro/guia/)](https://linnoff88-dev.github.io/arckhe-git-jardineiro/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
