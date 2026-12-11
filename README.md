@@ -16,7 +16,7 @@ Guia completo (landing + 6 páginas explicativas): **https://linnoff88-dev.githu
 
 - Explicativo 16:9 (3 min): https://github.com/linnoff88-dev/arckhe-git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-16x9.mp4
 - Reel 9:16 (31 s): https://github.com/linnoff88-dev/arckhe-git-jardineiro/releases/download/video-v1.0.0/git-jardineiro-reel.mp4
-- Players no guia: https://linnoff88-dev.github.io/arckhe-git-jardineiro/guia/#video/
+- Players no guia: https://inematds.github.io/git-jardineiro/guia/#video/
 
 O roteiro e o roteiro visual estão em `video/`.
 
