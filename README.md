@@ -46,4 +46,4 @@ O roteiro e o roteiro visual estão em `video/`.
 
 O texto mora em `src/<idioma>.json`; o HTML sai de `python3 src/build.py`.
 
-Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-git-jardineiro/
+Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-git-jardineiro/guia/
